@@ -1,0 +1,29 @@
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+ENV/
+.venv/
+
+# Node dependencies
+node_modules/
+.npm
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
